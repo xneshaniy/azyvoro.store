@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F3EFE8"/>
+  <rect x="36" y="36" width="528" height="528" stroke="#8C6B3F" stroke-opacity="0.25" stroke-width="1.5"/>
+  <circle cx="300" cy="275" r="95" stroke="#1C1B19" stroke-width="2.5"/>
+  <path d="M312 215L272 280H306L288 335L328 270H294L312 215Z" fill="#8C6B3F"/>
+  <text x="300" y="435" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#1C1B19">AZYVORO</text>
+  <text x="300" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3" fill="#6E685F">CERTIFIED ELECTRICAL SUPPLY</text>
+</svg>

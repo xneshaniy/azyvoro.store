@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <rect width="800" height="900" fill="#EAE3D7"/>
+  <rect x="48" y="48" width="704" height="804" stroke="#8C6B3F" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Architectural Pendant & Conduit Composition -->
+  <line x1="400" y1="48" x2="400" y2="260" stroke="#1C1B19" stroke-width="4"/>
+  <rect x="374" y="250" width="52" height="36" rx="2" fill="#8C6B3F"/>
+  <path d="M260 410C260 332.68 322.68 270 400 270C477.32 270 540 332.68 540 410H260Z" fill="#1C1B19"/>
+  <ellipse cx="400" cy="410" rx="140" ry="18" fill="#8C6B3F" fill-opacity="0.85"/>
+  <circle cx="400" cy="415" r="36" fill="#F8F5F0"/>
+  <!-- Warm Light Beam -->
+  <polygon points="260,410 540,410 660,760 140,760" fill="url(#warmGlow)" opacity="0.55"/>
+  <!-- Architectural Switch Plate & Copper Detail -->
+  <rect x="290" y="540" width="220" height="220" rx="4" fill="#F8F5F0" stroke="#1C1B19" stroke-width="2"/>
+  <rect x="322" y="572" width="68" height="156" rx="2" fill="#EAE3D7" stroke="#8C6B3F" stroke-width="1.5"/>
+  <rect x="410" y="572" width="68" height="156" rx="2" fill="#EAE3D7" stroke="#8C6B3F" stroke-width="1.5"/>
+  <line x1="356" y1="620" x2="356" y2="680" stroke="#1C1B19" stroke-width="3"/>
+  <circle cx="444" cy="650" r="10" fill="#8C6B3F"/>
+  <text x="400" y="815" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#6E685F">AZYVORO · ARCHITECTURAL SERIES</text>
+  <defs>
+    <linearGradient id="warmGlow" x1="400" y1="410" x2="400" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D4AF7A" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#EAE3D7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

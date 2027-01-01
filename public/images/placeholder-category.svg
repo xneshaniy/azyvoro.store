@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#EFEAE1"/>
+  <rect x="28" y="28" width="544" height="394" stroke="#8C6B3F" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="300" cy="200" r="64" stroke="#8C6B3F" stroke-width="2"/>
+  <path d="M308 158L280 203H304L292 242L320 197H296L308 158Z" fill="#1C1B19"/>
+  <text x="300" y="315" text-anchor="middle" font-family="Georgia, serif" font-size="18" letter-spacing="4" fill="#1C1B19">AZYVORO COLLECTION</text>
+</svg>
